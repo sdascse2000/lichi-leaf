@@ -63,7 +63,7 @@ CONFIDENCE_THRESHOLD = 50  # percent
 #MODEL_PATH = "vit_tiny_custom_subrata.pt"
 
 # Alternative:
-MODEL_PATH = "vit_best_model.pth"
+MODEL_PATH = "best_model.pth"
 
 
 # ============================================================
