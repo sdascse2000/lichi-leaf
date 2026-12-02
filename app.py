@@ -30,21 +30,19 @@ st.set_page_config(
 # ============================================================
 
 CLASS_NAMES = [
-    "Anthrax Leaf",
+    "Anthracnose",
     "Bituminous Leaf",
     "Curl Leaf",
     "Deficiency Leaf",
     "Dry Leaf",
-    "Entomosporium Leaf Spot on Woody Ornamentals",
     "Felt Leaf",
     "Fungal Leaf Spot",
     "Healthy Leaf",
     "Leaf Blight",
     "Leaf Gall",
-    "Litchi Algal Spot in Non-Direct Sunlight",
-    "Litchi Anthracnose on Cloudy Day",
-    "Litchi Leaf Mites in Direct Sunlight",
-    "Litchi Mayetiola After Raining"
+    "Litchi Algal Spot",
+    "Litchi Leaf Mites",
+    "Litchi Mayetiola"
 ]
 
 NUM_CLASSES = len(CLASS_NAMES)
@@ -61,9 +59,11 @@ CONFIDENCE_THRESHOLD = 50  # percent
 # MODEL FILE
 # ============================================================
 
-# Resolve model path relative to this script directory
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-MODEL_PATH = os.path.join(BASE_DIR, "best_model.pth")
+# Change this if you want to use the other checkpoint
+#MODEL_PATH = "vit_tiny_custom_subrata.pt"
+
+# Alternative:
+MODEL_PATH = "vit_best_model.pth"
 
 
 # ============================================================
@@ -335,7 +335,7 @@ if page == "Home":
     with col1:
         st.metric(
             "Disease Classes",
-            "14"
+            "12"
         )
 
     with col2:
@@ -394,7 +394,7 @@ elif page == "About":
         """
         The backend uses PyTorch and the timm library. The ViT-Tiny
         model receives a 224 × 224 RGB image and produces predictions
-        for 15 classes, consisting of 14 disease classes and one
+        for 13 classes, consisting of 12 disease classes and one
         healthy class.
         """
     )
